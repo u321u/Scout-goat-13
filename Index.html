@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scout Goat — Junk Removal, Cleaning & Pressure Washing</title>
+<meta name="description" content="Fast, friendly, affordable junk removal, housekeeping, and pressure washing. Same-day quotes. Licensed & insured. Serving Mobile, Pensacola, Biloxi & beyond. Call or text (251) 289-0478.">
+<link rel="icon" href="https://i.imgur.com/x3PtpZb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root { --pink:#f4cfe1; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+  .accent { background-color: var(--pink); }
+  .accent-text { color: #c26b8a; }
+  .shadow-float { box-shadow: 0 10px 25px rgba(0,0,0,.15); }
+  .tag { position:absolute; top:.5rem; left:.5rem; background:rgba(0,0,0,.65); color:#fff; font-size:.75rem; padding:.25rem .5rem; border-radius:.375rem; }
+  .tag.after { background:#166534cc; }
+  .input { border:1px solid #e5e7eb; border-radius:.375rem; padding:.5rem .75rem; }
+  .btn-primary { background:#000; color:#fff; padding:.75rem 1.25rem; border-radius:.5rem; }
+  .badge { border:1px solid #e5e7eb; padding:.35rem .6rem; border-radius:.375rem; }
+</style>
+</head>
+<body class="bg-white text-gray-900">
+
+<!-- Sticky mobile CTA bar -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 border-t">
+  <div class="max-w-6xl mx-auto flex">
+    <a href="tel:+12512890478" aria-label="Call now" class="flex-1 text-center py-3 bg-black text-white font-semibold">Call Now</a>
+    <a href="sms:+12512890478?&body=Hi%20Scout%20Goat!%20Can%20I%20text%20photos%20for%20a%20fast%20quote%3F" aria-label="Text photos for a quote" class="flex-1 text-center py-3 font-semibold">Text Photos</a>
+  </div>
+</div>
+
+<!-- Floating desktop CTA -->
+<div class="hidden md:flex fixed bottom-6 right-6 z-50 flex-col gap-2">
+  <a href="tel:+12512890478" aria-label="Call now" class="px-5 py-3 rounded-full bg-black text-white shadow-float hover:opacity-90">Call Now</a>
+  <a href="sms:+12512890478?&body=Hi%20Scout%20Goat!%20Can%20I%20text%20photos%20for%20a%20fast%20quote%3F" aria-label="Text photos for a quote" class="px-5 py-3 rounded-full bg-white border shadow-float hover:bg-gray-50">Text Photos</a>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 bg-white/90 backdrop-blur border-b z-40">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <img src="https://i.imgur.com/x3PtpZb.png" alt="Scout Goat logo" class="w-10 h-10 object-contain rounded">
+      <span class="font-extrabold">Scout Goat</span>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="#services" class="hover:underline">Services</a>
+      <a href="#pricing" class="hover:underline">Pricing</a>
+      <a href="#areas" class="hover:underline">Areas</a>
+      <a href="#reviews" class="hover:underline">Reviews</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </nav>
+    <a href="tel:+12512890478" class="px-4 py-2 rounded border accent hover:opacity-90 text-sm font-semibold">Call (251) 289-0478</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="bg-gray-50 pt-8 pb-20 md:pb-16">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+        Junk Removal, Cleaning & Pressure Washing — <span class="accent-text">Fast, Friendly, Affordable.</span>
+      </h1>
+      <p class="mt-4 text-lg">Same-day quotes. Licensed & insured. We serve Mobile, Pensacola, Biloxi & beyond.</p>
+      <ul class="mt-4 text-sm text-gray-700 list-disc ml-5">
+        <li>On-time arrival & transparent pricing</li>
+        <li>Photo-verified before/after</li>
+        <li>4 interest-free payment plans</li>
+      </ul>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="tel:+12512890478" class="px-5 py-3 rounded bg-black text-white hover:opacity-90">Call or Text Now</a>
+        <a href="#contact" class="px-5 py-3 rounded border hover:bg-gray-100">Get a Free Quote</a>
+        <span class="px-3 py-2 text-xs border rounded accent">Payment plans available</span>
+      </div>
+    </div>
+    <div class="relative">
+      <img src="https://i.imgur.com/9K5f5ez.jpg" alt="Before and after cleanup" class="rounded-lg shadow-lg w-full h-auto">
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6">Services</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-lg border">
+        <h3 class="font-semibold text-xl mb-2">Junk Removal</h3>
+        <ul class="list-disc ml-5 space-y-1 text-gray-700">
+          <li>Single items & full cleanouts</li>
+          <li>Yard debris & construction waste</li>
+          <li>We load, haul, and dispose</li>
+        </ul>
+      </div>
+      <div class="p-6 rounded-lg border">
+        <h3 class="font-semibold text-xl mb-2">Housekeeping & Cleaning</h3>
+        <ul class="list-disc ml-5 space-y-1 text-gray-700">
+          <li>Move-in/move-out & deep cleans</li>
+          <li>Recurring housekeeping</li>
+          <li>Kitchens, baths, floors</li>
+        </ul>
+      </div>
+      <div class="p-6 rounded-lg border">
+        <h3 class="font-semibold text-xl mb-2">Pressure Washing</h3>
+        <ul class="list-disc ml-5 space-y-1 text-gray-700">
+          <li>Houses, driveways, patios, fences</li>
+          <li>Soft-wash for siding/roofs</li>
+          <li>Eco-safe practices</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6">What Neighbors Say</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white border rounded-lg p-6 shadow-sm">
+        <p class="text-yellow-500 text-xl mb-2">★★★★★</p>
+        <p>“Very responsive and easy to work with. Was able to get the job done in a timely manner. Pleasure to deal with.”</p>
+        <p class="mt-2 text-sm text-gray-600">— Jenifer, Oct 7</p>
+      </div>
+      <div class="bg-white border rounded-lg p-6 shadow-sm">
+        <p class="text-yellow-500 text-xl mb-2">★★★★★</p>
+        <p>“Did the work in the POURING rain! Prompt and thorough — now my porches are spotless. Thank you so much!”</p>
+        <p class="mt-2 text-sm text-gray-600">— Myredna W., Oct 6</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6">Get a Free Quote</h2>
+    <form action="https://formspree.io/f/your-id" method="POST" class="grid md:grid-cols-2 gap-4 bg-white p-6 rounded-lg border">
+      <input type="text" name="name" placeholder="Your Name" required class="input">
+      <input type="tel" name="phone" placeholder="Phone" required class="input">
+      <textarea name="message" placeholder="Tell us about your job..." class="input md:col-span-2"></textarea>
+      <div class="md:col-span-2 flex items-center gap-3">
+        <button class="px-5 py-3 rounded bg-black text-white hover:opacity-90">Send Request</button>
+        <a href="tel:+12512890478" class="underline">or Call (251) 289-0478</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="py-12 border-t text-center text-sm text-gray-600">
+  © 2025 Scout Goat • Mobile, AL • Follow us on 
+  <a href="https://www.instagram.com/scoutgoat47" class="underline">Instagram</a>, 
+  <a href="https://www.tiktok.com/@scoutgoat47" class="underline">TikTok</a>, 
+  <a href="https://www.youtube.com/@ScoutGOAT47" class="underline">YouTube</a>
+</footer>
+
+</body>
+</html>
